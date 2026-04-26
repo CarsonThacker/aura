@@ -1,0 +1,29 @@
+{
+  "source": "https://johnggli.github.io/linktree/",
+  "exportedAt": "2026-04-26T21:40:34.462Z",
+  "totalFiles": 20,
+  "failedCount": 0,
+  "failedResources": [],
+  "fileList": [
+    "assets/fonts/fa-brands-400-1.eot",
+    "assets/fonts/fa-brands-400.eot",
+    "assets/fonts/fa-brands-400.ttf",
+    "assets/fonts/fa-brands-400.woff",
+    "assets/fonts/fa-brands-400.woff2",
+    "assets/fonts/fa-regular-400-1.eot",
+    "assets/fonts/fa-regular-400.eot",
+    "assets/fonts/fa-regular-400.ttf",
+    "assets/fonts/fa-regular-400.woff",
+    "assets/fonts/fa-regular-400.woff2",
+    "assets/fonts/fa-solid-900-1.eot",
+    "assets/fonts/fa-solid-900.eot",
+    "assets/fonts/fa-solid-900.ttf",
+    "assets/fonts/fa-solid-900.woff",
+    "assets/fonts/fa-solid-900.woff2",
+    "assets/images/fa-brands-400.svg",
+    "assets/images/fa-regular-400.svg",
+    "assets/images/fa-solid-900.svg",
+    "assets/styles.css",
+    "linktree/index.html"
+  ]
+}
